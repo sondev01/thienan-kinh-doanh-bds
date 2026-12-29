@@ -1,0 +1,16 @@
+{
+  "name": "thienan-kinh-doanh-bds",
+  "owner": {
+    "name": "Phòng Kinh doanh Bất động sản"
+  },
+  "metadata": {
+    "description": "Skill theo vị trí của Phòng Kinh doanh Bất động sản: 7 skill nghiệp vụ và 1 skill ghi góp ý."
+  },
+  "plugins": [
+    {
+      "name": "thienan-kinh-doanh-bds",
+      "source": "./",
+      "description": "Skill theo vị trí của Phòng Kinh doanh Bất động sản: 7 skill nghiệp vụ và 1 skill ghi góp ý."
+    }
+  ]
+}
